@@ -10,8 +10,16 @@
  
 <br></br>
 
-## install config
+## install method 1
 ```
-wget -qO- https://raw.githubusercontent.com/xiv3r/Acunetix-v24.10.241106172/refs/heads/main/config.sh | sudo sh
+git clone https://github.com/krishnenduash/Acunetix-v24.10.git
+cd Acunetix-v24.10
+chmod +x install_acunetix.sh
+sudo ./install_acunetix.sh
 ```
+## install method 2
+```
+wget -qO- https://raw.githubusercontent.com/krishnenduash/Acunetix-v24.10/refs/heads/main/install_acunetix.sh | sudo sh
+```
+
 ## Now login back to application
